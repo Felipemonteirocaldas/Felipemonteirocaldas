@@ -10,7 +10,7 @@ out('header.svg', `
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="170" viewBox="0 0 880 170" ${FONT}>
   <rect width="880" height="170" rx="14" fill="${C.bg}" stroke="${C.line}"/>
   <rect x="32" y="40" width="6" height="90" rx="3" fill="${C.accent}"/>
-  <text x="58" y="78" fill="${C.text}" font-size="34" font-weight="700">Felipe Monteiro Caldas</text>
+  <text x="58" y="78" fill="${C.text}" font-size="34" font-weight="700">Felipe Monteiro</text>
   <text x="58" y="108" fill="${C.muted}" font-size="16">Founder · BLACK DOG — custom websites, web apps and SaaS</text>
   <text x="58" y="132" fill="${C.muted}" font-size="14">React · TypeScript · Supabase · Rust · Tauri  —  Brazil</text>
   <g fill="none" stroke="${C.line}" stroke-width="1.5">

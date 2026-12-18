@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Felipe Monteiro Caldas, founder of BLACK DOG: custom websites, web apps and SaaS" />
+<img src="profile/header.svg" width="100%" alt="Felipe Monteiro, founder of BLACK DOG: custom websites, web apps and SaaS" />
 
 <br/>
 
