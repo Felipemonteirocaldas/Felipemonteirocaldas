@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="170" viewBox="0 0 880 170" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="880" height="170" rx="14" fill="#0d0d0f" stroke="#26262b"/>
+  <rect x="32" y="40" width="6" height="90" rx="3" fill="#e8b04b"/>
+  <text x="58" y="78" fill="#f2f2f2" font-size="34" font-weight="700">Felipe Monteiro Caldas</text>
+  <text x="58" y="108" fill="#9a9aa2" font-size="16">Founder · BLACK DOG — custom websites, web apps and SaaS</text>
+  <text x="58" y="132" fill="#9a9aa2" font-size="14">React · TypeScript · Supabase · Rust · Tauri  —  Brazil</text>
+  <g fill="none" stroke="#26262b" stroke-width="1.5">
+    <path d="M620 120 C 660 80, 700 80, 740 120 S 820 160, 850 110"/>
+    <path d="M620 135 C 660 95, 700 95, 740 135 S 820 175, 850 125" stroke="#e8b04b" opacity="0.7"/>
+  </g>
+</svg>
