@@ -9,8 +9,7 @@
 
 </div>
 
-Fundador da **[BLACK DOG](https://www.blackdogbr.com)** · sites, sistemas e SaaS sob medida.
-Founder of **BLACK DOG** · custom websites, web apps and SaaS. 🇧🇷 Brazil
+Founder of **[BLACK DOG](https://www.blackdogbr.com)** · custom websites, web apps and SaaS. 🇧🇷 Brazil
 
 ## 01 / Open source
 
@@ -18,29 +17,29 @@ Founder of **BLACK DOG** · custom websites, web apps and SaaS. 🇧🇷 Brazil
   <a href="https://github.com/Felipemonteirocaldas/tidewise"><img src="profile/card-tidewise.svg" width="49%" alt="Tidewise: tide, weather and beach forecasts for Pernambuco. Rust, Tauri 2, React. MIT." /></a>
 </p>
 
-## 02 / Produtos / Products
+## 02 / Products
 
 <p align="center">
   <a href="https://audiodash-five.vercel.app"><img src="profile/card-audiodash.svg" width="49%" alt="AudioDash: SaaS for audiologists" /></a>
   <a href="https://blackdogflow.vercel.app"><img src="profile/card-blackdogflow.svg" width="49%" alt="BlackDog Flow: internal agency management" /></a>
 </p>
 
-## 03 / Sites de clientes / Client work
+## 03 / Client work
 
 <p align="center">
   <img src="profile/card-clients.svg" width="49%" alt="Client websites: industry, architecture, schools and health" />
 </p>
 
-| Cliente | Segmento | Link |
+| Client | Industry | Link |
 |---|---|---|
-| Soprani Engineering | Máquinas para embalagens metálicas · Metal packaging machinery | [sopraniengineering.com](https://www.sopraniengineering.com) |
-| Studio Abuchain | Arquitetura e interiores, site em PT/EN/IT · Architecture studio | [ver site](https://studio-abuchain.vercel.app) |
-| Colégio Assunção | Escola, Educação Infantil ao Ensino Médio · School | [ver site](https://colegioassuncao.vercel.app) |
-| Escola Tempo de Aprender | Escola, Educação Infantil e Fundamental · School | [ver site](https://tempodeaprender-page.vercel.app) |
-| Otus Soluções Auditivas | Clínica de saúde auditiva · Hearing clinic | [ver site](https://otus-solucoes-auditivas.vercel.app) |
-| Brenda Cardim | Psicóloga clínica online · Online psychologist | [ver site](https://brenda-cardim.vercel.app) |
+| Soprani Engineering | Metal packaging machinery | [sopraniengineering.com](https://www.sopraniengineering.com) |
+| Studio Abuchain | Architecture and interiors, site in PT/EN/IT | [visit site](https://studio-abuchain.vercel.app) |
+| Colégio Assunção | School, preschool to high school | [visit site](https://colegioassuncao.vercel.app) |
+| Escola Tempo de Aprender | School, preschool and elementary | [visit site](https://tempodeaprender-page.vercel.app) |
+| Otus Soluções Auditivas | Hearing care clinic | [visit site](https://otus-solucoes-auditivas.vercel.app) |
+| Brenda Cardim | Online clinical psychologist | [visit site](https://brenda-cardim.vercel.app) |
 
-> Código dos projetos de clientes é privado. · Client source code is private.
+> Client source code is private.
 
 ## 04 / Stack
 
